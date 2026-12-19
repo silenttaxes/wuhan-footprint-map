@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" role="img" aria-label="团子：围着蜂蜜黄围巾的 Q 版小熊">
+  <defs>
+    <linearGradient id="xiongFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CE9A74"/>
+      <stop offset="1" stop-color="#AD7653"/>
+    </linearGradient>
+    <linearGradient id="xiongOverall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ABEDC"/>
+      <stop offset="1" stop-color="#559AC2"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="188" rx="46" ry="8" fill="#3E3340" opacity=".16"/>
+  <!-- 圆耳朵 -->
+  <circle cx="36" cy="58" r="23" fill="#B9825D" stroke="#423642" stroke-width="4.4"/>
+  <circle cx="36" cy="58" r="11.5" fill="#EABD94"/>
+  <circle cx="124" cy="58" r="23" fill="#B9825D" stroke="#423642" stroke-width="4.4"/>
+  <circle cx="124" cy="58" r="11.5" fill="#EABD94"/>
+  <!-- 鞋子 -->
+  <path d="M46 180C47 171 74 171 75 180L78 188C78 194 42 194 42 187Z" fill="#6B4B3C" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M114 180C113 171 86 171 85 180L82 188C82 194 118 194 118 187Z" fill="#6B4B3C" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M49 188V193M57 188V194M103 188V194M111 188V193" fill="none" stroke="#A47B62" stroke-width="3" stroke-linecap="round"/>
+  <!-- 奶咖色毛衣身体 -->
+  <path d="M51 132C62 124 98 124 109 132L119 173C118 182 104 186 80 186C56 186 42 182 41 173Z" fill="#F8E7C9" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 背带裤 -->
+  <path d="M57 139H103L111 174C110 182 98 186 80 186C62 186 50 182 49 174Z" fill="url(#xiongOverall)" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M58 136L48 138L49 152L61 152ZM102 136L112 138L111 152L99 152Z" fill="#6DB1D3" stroke="#423642" stroke-width="3.8" stroke-linejoin="round"/>
+  <circle cx="57" cy="147" r="4" fill="#FFE096" stroke="#423642" stroke-width="2.5"/>
+  <circle cx="103" cy="147" r="4" fill="#FFE096" stroke="#423642" stroke-width="2.5"/>
+  <path d="M66 156C71 152 91 152 96 157V169C89 174 71 174 65 169Z" fill="#8DCBE4" stroke="#423642" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M80 160C78 156 70 159 74 165L81 171L88 165C92 158 83 156 80 160Z" fill="#FFF2D2"/>
+  <!-- 小手臂 -->
+  <path d="M54 139C40 145 30 156 34 168C38 177 52 172 56 160L61 147Z" fill="#F8E7C9" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M106 139C120 145 130 156 126 168C122 177 108 172 104 160L99 147Z" fill="#F8E7C9" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <circle cx="40" cy="167" r="9.5" fill="#BB8662" stroke="#423642" stroke-width="3.8"/>
+  <circle cx="120" cy="167" r="9.5" fill="#BB8662" stroke="#423642" stroke-width="3.8"/>
+  <!-- 围巾 -->
+  <path d="M47 126C64 135 97 135 113 126L115 140C98 149 63 149 46 139Z" fill="#FFD35F" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M103 139L116 143L116 161L107 168L100 154Z" fill="#FFD35F" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M106 148L111 150M106 155L111 157" stroke="#E3A538" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M109 166V177M109 167L113 174M109 167L105 174" stroke="#DCA13A" stroke-width="3" stroke-linecap="round"/>
+  <!-- 大脑袋 -->
+  <ellipse cx="80" cy="91" rx="53" ry="49" fill="url(#xiongFur)" stroke="#423642" stroke-width="4.2"/>
+  <!-- 额头高光 -->
+  <path d="M57 58C66 49 79 46 90 48" fill="none" stroke="#E6B591" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 奶油色口鼻 -->
+  <ellipse cx="80" cy="106" rx="29" ry="21" fill="#FCE9CF"/>
+  <!-- 眼睛 -->
+  <ellipse cx="59" cy="91" rx="6.9" ry="9.2" fill="#41313A"/>
+  <ellipse cx="101" cy="91" rx="6.9" ry="9.2" fill="#41313A"/>
+  <circle cx="61.3" cy="87.7" r="2.9" fill="#FFFFFF"/>
+  <circle cx="103.3" cy="87.7" r="2.9" fill="#FFFFFF"/>
+  <circle cx="56.8" cy="94.3" r="1.4" fill="#FFFFFF" opacity=".9"/>
+  <circle cx="98.8" cy="94.3" r="1.4" fill="#FFFFFF" opacity=".9"/>
+  <ellipse cx="44" cy="108" rx="10.5" ry="5.8" fill="#FF9D89" opacity=".42"/>
+  <ellipse cx="116" cy="108" rx="10.5" ry="5.8" fill="#FF9D89" opacity=".42"/>
+  <ellipse cx="80" cy="101" rx="8.2" ry="6" fill="#46333A"/>
+  <ellipse cx="77.6" cy="99" rx="2.4" ry="1.4" fill="#80666C" opacity=".9"/>
+  <path d="M80 107V112M80 112C75 118 69 118 66 113M80 112C85 118 91 118 94 113" fill="none" stroke="#654841" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- 小雀斑 -->
+  <circle cx="55" cy="110" r="1.4" fill="#BA8561" opacity=".8"/>
+  <circle cx="60" cy="113" r="1.3" fill="#BA8561" opacity=".7"/>
+  <circle cx="105" cy="110" r="1.4" fill="#BA8561" opacity=".8"/>
+  <circle cx="100" cy="113" r="1.3" fill="#BA8561" opacity=".7"/>
+</svg>

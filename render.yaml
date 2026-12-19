@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wuhan-footprint-map
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: WUHAN_DATA_DIR
+        value: /data

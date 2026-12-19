@@ -1,0 +1,7 @@
+data/wuhan.json
+.git
+node_modules
+tests
+screenshots
+*.zip
+*.log

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" role="img" aria-label="波波：围着珊瑚红围巾的 Q 版小企鹅">
+  <defs>
+    <linearGradient id="pengBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#486780"/>
+      <stop offset="1" stop-color="#324C67"/>
+    </linearGradient>
+    <linearGradient id="pengScarf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9583"/>
+      <stop offset="1" stop-color="#F26E68"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="188" rx="44" ry="8" fill="#3E3340" opacity=".16"/>
+  <!-- 小翅膀 -->
+  <path d="M48 137C29 138 19 154 25 169C31 178 45 171 50 158L56 145Z" fill="#3D5B77" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M112 137C131 138 141 154 135 169C129 178 115 171 110 158L104 145Z" fill="#3D5B77" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 橙色脚丫 -->
+  <ellipse cx="55" cy="185" rx="22" ry="10" fill="#FFB24F" stroke="#423642" stroke-width="4.2"/>
+  <ellipse cx="105" cy="185" rx="22" ry="10" fill="#FFB24F" stroke="#423642" stroke-width="4.2"/>
+  <path d="M47 188L46 193M55 188V194M103 188V194M112 188L113 193" fill="none" stroke="#D9852F" stroke-width="3" stroke-linecap="round"/>
+  <!-- 深蓝身体 -->
+  <path d="M50 131C62 123 98 123 110 131L120 169C120 181 104 187 80 187C56 187 40 181 40 169Z" fill="url(#pengBody)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 白肚皮 -->
+  <ellipse cx="80" cy="160" rx="27" ry="25" fill="#FFF6E5"/>
+  <!-- 蝴蝶结 -->
+  <path d="M75 156L61 148C58 154 58 161 61 167L75 160Z" fill="#FF8B7A" stroke="#423642" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M85 156L99 148C102 154 102 161 99 167L85 160Z" fill="#FF8B7A" stroke="#423642" stroke-width="3.4" stroke-linejoin="round"/>
+  <circle cx="80" cy="158" r="7.5" fill="#FFD16A" stroke="#423642" stroke-width="3.4"/>
+  <!-- 围巾 -->
+  <path d="M46 127C64 136 97 136 114 127L114 140C96 150 64 150 46 140Z" fill="url(#pengScarf)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M101 141C110 142 119 149 118 158L116 174L103 167L98 153Z" fill="#FF7F73" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M106 155L112 160M105 164L112 168" fill="none" stroke="#FFC0AF" stroke-width="3" stroke-linecap="round"/>
+  <!-- 大脑袋 -->
+  <ellipse cx="80" cy="89" rx="55" ry="50" fill="url(#pengBody)" stroke="#423642" stroke-width="4.2"/>
+  <!-- 头顶呆毛 -->
+  <path d="M77 41C73 31 81 27 86 33C90 37 86 42 84 44" fill="#3D5B77" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <!-- 白色脸庞 -->
+  <path d="M80 60C68 47 47 53 45 77C43 102 59 124 80 133C101 124 117 102 115 77C113 53 92 47 80 60Z" fill="#FFF8EB" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 小腮红和眼睛 -->
+  <ellipse cx="54" cy="111" rx="10" ry="5.5" fill="#FF9D99" opacity=".42"/>
+  <ellipse cx="106" cy="111" rx="10" ry="5.5" fill="#FF9D99" opacity=".42"/>
+  <ellipse cx="61" cy="92" rx="7.2" ry="9.8" fill="#3C3038"/>
+  <ellipse cx="99" cy="92" rx="7.2" ry="9.8" fill="#3C3038"/>
+  <circle cx="63.5" cy="88.3" r="3" fill="#FFFFFF"/>
+  <circle cx="101.5" cy="88.3" r="3" fill="#FFFFFF"/>
+  <circle cx="59" cy="95.3" r="1.4" fill="#FFFFFF" opacity=".9"/>
+  <circle cx="97" cy="95.3" r="1.4" fill="#FFFFFF" opacity=".9"/>
+  <!-- 小橘嘴 -->
+  <path d="M68 101C73 95 87 95 92 101C88 110 84 113 80 114C76 113 72 110 68 101Z" fill="#FFAD4F" stroke="#423642" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M72 105C76 107 84 107 88 105" fill="none" stroke="#C87733" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- 小高光 -->
+  <path d="M31 66C34 60 39 56 44 55" fill="none" stroke="#7AA0B9" stroke-width="3.4" stroke-linecap="round" opacity=".8"/>
+</svg>

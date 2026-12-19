@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" role="img" aria-label="桃桃：戴着奶油色贝雷帽的 Q 版女孩">
+  <defs>
+    <linearGradient id="taoHair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B97B67"/>
+      <stop offset="1" stop-color="#955B51"/>
+    </linearGradient>
+    <linearGradient id="taoDress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#65CDBF"/>
+      <stop offset="1" stop-color="#46ADA6"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="188" rx="43" ry="8" fill="#3E3340" opacity=".16"/>
+  <!-- 后发 -->
+  <path d="M23 96C19 53 46 22 83 19C122 17 144 52 139 98C138 122 131 140 119 147H40C28 137 24 118 23 96Z" fill="url(#taoHair)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 小皮鞋 -->
+  <path d="M48 180C50 172 72 172 75 180L78 188C79 194 44 195 43 188Z" fill="#7D4D49" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M112 180C110 172 88 172 85 180L82 188C81 194 116 195 117 188Z" fill="#7D4D49" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M52 179H72M88 179H108" stroke="#A76C62" stroke-width="3" stroke-linecap="round"/>
+  <!-- 小胳膊 -->
+  <path d="M57 136C43 135 31 145 30 157C30 169 44 172 52 161L62 146Z" fill="#FFF0D4" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M103 136C117 135 129 145 130 157C130 169 116 172 108 161L98 146Z" fill="#FFF0D4" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <circle cx="37" cy="163" r="9.5" fill="#FFE5CE" stroke="#423642" stroke-width="4"/>
+  <circle cx="123" cy="163" r="9.5" fill="#FFE5CE" stroke="#423642" stroke-width="4"/>
+  <!-- 背带裙 -->
+  <path d="M55 130C65 123 95 123 105 130L118 169C120 180 105 186 80 186C55 186 40 180 42 169Z" fill="url(#taoDress)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M56 133C54 143 54 152 55 160M104 133C106 143 106 152 105 160" fill="none" stroke="#277E7C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="56" cy="136" r="4.8" fill="#FFE08A" stroke="#423642" stroke-width="2.8"/>
+  <circle cx="104" cy="136" r="4.8" fill="#FFE08A" stroke="#423642" stroke-width="2.8"/>
+  <!-- 奶油衬衫领 -->
+  <path d="M63 127L80 140L97 127L91 123H69Z" fill="#FFF6E2" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="80" cy="144" r="3.2" fill="#E86E63"/>
+  <path d="M66 150C71 145 91 145 95 151V161C91 168 70 168 65 161Z" fill="#FF8F82" stroke="#423642" stroke-width="3.6" stroke-linejoin="round"/>
+  <path d="M80 155C77 151 70 154 73 160L81 166L88 159C90 153 83 151 80 155Z" fill="#FFF6E2"/>
+  <!-- 脸 -->
+  <ellipse cx="31" cy="100" rx="10" ry="12" fill="#FFE5CE" stroke="#423642" stroke-width="4"/>
+  <ellipse cx="131" cy="100" rx="10" ry="12" fill="#FFE5CE" stroke="#423642" stroke-width="4"/>
+  <ellipse cx="81" cy="91" rx="52" ry="47" fill="#FFE6CF" stroke="#423642" stroke-width="4.2"/>
+  <!-- 刘海 -->
+  <path d="M28 92C29 54 54 36 84 34C116 32 136 56 135 93C126 86 118 77 112 64C104 79 92 85 78 84C66 84 57 82 49 78C42 84 35 89 28 92Z" fill="url(#taoHair)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M49 59C61 47 82 44 100 48" fill="none" stroke="#D29580" stroke-width="3.6" stroke-linecap="round" opacity=".8"/>
+  <!-- 奶油贝雷帽 -->
+  <path d="M28 58C22 30 51 10 87 13C115 15 135 34 128 52C103 46 82 49 63 54C50 58 38 60 28 58Z" fill="#FFE09A" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M35 54C55 49 86 42 122 48" fill="none" stroke="#F3BE63" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M73 15C70 8 78 5 82 12" fill="none" stroke="#423642" stroke-width="4" stroke-linecap="round"/>
+  <path d="M104 28C110 29 114 34 114 39" fill="none" stroke="#FFF1C8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- 五官 -->
+  <ellipse cx="60" cy="97" rx="7.3" ry="9.8" fill="#44313C"/>
+  <ellipse cx="101" cy="97" rx="7.3" ry="9.8" fill="#44313C"/>
+  <circle cx="62.5" cy="93.3" r="3" fill="#FFFFFF"/>
+  <circle cx="103.5" cy="93.3" r="3" fill="#FFFFFF"/>
+  <circle cx="57.5" cy="100.5" r="1.5" fill="#FFFFFF" opacity=".9"/>
+  <circle cx="98.5" cy="100.5" r="1.5" fill="#FFFFFF" opacity=".9"/>
+  <ellipse cx="45" cy="110" rx="11" ry="6" fill="#FF8D85" opacity=".46"/>
+  <ellipse cx="117" cy="110" rx="11" ry="6" fill="#FF8D85" opacity=".46"/>
+  <ellipse cx="82" cy="106" rx="1.6" ry="1.2" fill="#CB8F81"/>
+  <path d="M74 112C77 110 79 112 82 112C85 112 87 110 90 112" fill="none" stroke="#9E5A57" stroke-width="3" stroke-linecap="round"/>
+  <path d="M78 115C80 120 85 120 87 115Z" fill="#D97974" stroke="#8F504F" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

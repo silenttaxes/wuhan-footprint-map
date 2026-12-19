@@ -1,0 +1,12 @@
+{
+  "name": "wuhan-footprint-map",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "落脚 · 武汉 —— 只做地图底座的武汉实时落脚地图：真实地理、个人标记、SSE 同步。",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/api.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

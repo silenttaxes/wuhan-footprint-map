@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#15586a">
+  <meta name="description" content="落脚 · 武汉：在真实地图上留一枚自己的小标记。只做地图底座的武汉同城小足迹地图，不读取真实定位。">
+  <title>落脚 · 武汉｜在真实地图上，留一枚小脚印</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect rx='18' width='64' height='64' fill='%231c6570'/%3E%3Ccircle cx='32' cy='26' r='12' fill='%23ffd37a'/%3E%3Cpath d='M9 45c9-7 15 1 23-3s15-8 23-1v14H9z' fill='%2377dccc'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main id="map" aria-label="武汉市真实互动地图"></main>
+  <div class="map-wash" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand glass-dark">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40"><path d="M20 5.5c-6.5 0-11.5 5-11.5 11.3 0 8.1 9.9 16.5 11.1 17.5.2.1.5.1.7 0 1.3-1 11.2-9.4 11.2-17.5C31.5 10.5 26.5 5.5 20 5.5Z" fill="#fff6dc"/><circle cx="20" cy="16.5" r="4.1" fill="#ec8068"/></svg>
+      </span>
+      <div class="brand-copy">
+        <div class="brand-row"><b>落脚<i>·</i>武汉</b><span class="beta">WUHAN BETA</span></div>
+        <small>在真实的地图上，留一枚自己的小脚印。</small>
+      </div>
+    </div>
+    <div class="top-status">
+      <span class="privacy-pill glass-light"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.8 3.1 8 7.5 9.5 4.4-1.5 7.5-4.7 7.5-9.5V6L12 3Z"/><path d="m8.7 12 2.2 2.2 4.3-4.5"/></svg>手动选点，不读取真实定位</span>
+      <span class="online-pill glass-light"><i></i><span><b id="onlineCount">1</b> 人此刻在线</span></span>
+    </div>
+  </header>
+
+  <div id="modeHint" class="mode-hint glass-dark" hidden role="status">
+    <span class="crosshair" aria-hidden="true"></span>
+    <span id="modeText">在地图上点一下，选一个武汉的落脚点</span>
+    <kbd>Esc</kbd><span>取消</span>
+  </div>
+
+  <aside class="right-rail" aria-label="地图控制">
+    <button type="button" id="btnFit" class="rail-btn" title="回到武汉全图" aria-label="回到武汉全图"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>全城</span></button>
+    <button type="button" id="btnZoomIn" class="rail-btn" title="放大" aria-label="放大"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+    <button type="button" id="btnZoomOut" class="rail-btn" title="缩小" aria-label="缩小"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  </aside>
+
+  <section class="me-card glass-light" id="meCard" aria-label="我的落脚点">
+    <div id="meEmpty" class="me-empty">
+      <div class="ghost-avatar" aria-hidden="true"><span>?</span></div>
+      <div class="me-copy"><small>YOU HAVEN'T LANDED YET</small><b>你还没落脚</b><p>选一个武汉市内的位置，放下自己的小标记。</p></div>
+      <button type="button" id="btnStart" class="btn-primary">我也落脚 <span>＋</span></button>
+    </div>
+    <div id="meFilled" class="me-filled" hidden>
+      <div class="me-top"><div class="me-avatar"><img id="meAvatar" alt=""></div><div class="me-copy"><small>我的落脚点 <span id="meDemoBadge" hidden>示例</span></small><b id="meName">—</b><p id="meBio">—</p><span class="district-chip" id="meDistrict">—</span></div><button type="button" id="btnRemove" class="text-btn danger" title="收起我的标记">收起</button></div>
+      <div class="me-actions"><button type="button" id="btnMove" class="btn-outline"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>搬个家</button><button type="button" id="btnEdit" class="btn-outline"><svg viewBox="0 0 24 24"><path d="m4 20 4.5-1L20 7.5a2.1 2.1 0 0 0-3-3L5.5 16Z"/></svg>改名片</button></div>
+    </div>
+  </section>
+
+  <section id="pinCard" class="pin-card glass-light" hidden aria-live="polite">
+    <button type="button" class="card-close" id="pinCardClose" aria-label="关闭名片">×</button>
+    <div class="pin-card-head"><div class="card-avatar"><img id="cardAvatar" alt=""></div><div><div class="card-name-row"><h3 id="cardName">—</h3><span id="cardBadge" class="micro-badge">示例邻居</span></div><span class="district-chip" id="cardDistrict">—</span></div></div>
+    <p id="cardBio" class="card-bio">—</p>
+    <div id="cardDemoNote" class="demo-note" hidden>这是铺地图用的示例邻居，不是真实访客。</div>
+    <div class="card-foot"><span>在武汉留了个小脚印</span><span id="cardTime"></span></div>
+  </section>
+
+  <div class="legend glass-light"><span><i class="dot me"></i>我的标记</span><span><i class="dot guest"></i>真实访客</span><span><i class="dot demo"></i>示例邻居</span></div>
+  <button type="button" id="btnStartFloat" class="float-cta" hidden>＋ 在地图上落脚</button>
+  <a class="attribution" href="https://www.amap.com/" target="_blank" rel="noopener noreferrer">地图数据 © 高德地图</a>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="identityModal" class="modal-layer" hidden>
+    <div class="modal-scrim" data-close-modal></div>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="card-close" id="modalClose" aria-label="关闭">×</button>
+      <div class="modal-head"><span class="kicker">MAKE YOUR MARK</span><h2 id="modalTitle">把脚印留在武汉</h2><p id="modalSubtitle">先选一个身份。之后还可以改名片，或者随时搬个家。</p></div>
+      <form id="identityForm" novalidate>
+        <div class="picked-place"><span class="pulse-dot"></span><span>落脚点</span><b id="pickedDistrict">—</b><small>仅在你点击的位置，不读取真实定位</small></div>
+        <fieldset class="avatar-field"><legend>挑一个 Q 版分身</legend><div id="avatarPicker" class="avatar-picker" role="radiogroup" aria-label="选择 Q 版分身"></div></fieldset>
+        <div class="field"><label for="nameInput">怎么称呼你 <small><span id="nameCount">0</span>/12</small></label><input id="nameInput" type="text" maxlength="12" autocomplete="off" placeholder="比如：东湖等日落"></div>
+        <div class="field"><label for="bioInput">此刻的一句话 <small>可选 · <span id="bioCount">0</span>/30</small></label><input id="bioInput" type="text" maxlength="30" autocomplete="off" placeholder="比如：在粮道街认真过早"></div>
+        <div id="formError" class="form-error" role="alert" hidden></div>
+        <div class="modal-actions"><button type="button" id="modalCancel" class="btn-outline">先不了</button><button type="submit" id="modalSubmit" class="btn-primary">就在这里落脚</button></div>
+        <p class="form-privacy">称呼与状态会公开展示，请不要填写真实姓名、联系方式或住址。<br>这里没有聊天、回复或触碰功能，只是一张把同城小脚印放在一起的地图。</p>
+      </form>
+    </section>
+  </div>
+  <div id="loading" class="loading"><span></span>正在铺开武汉地图…</div>
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

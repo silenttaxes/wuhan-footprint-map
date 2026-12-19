@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" role="img" aria-label="绵绵：戴着雏菊发夹的 Q 版小白兔">
+  <defs>
+    <linearGradient id="mianFur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="1" stop-color="#FFF2DF"/>
+    </linearGradient>
+    <linearGradient id="mianDress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9BE3CF"/>
+      <stop offset="1" stop-color="#6FCDB8"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="188" rx="46" ry="8" fill="#3E3340" opacity=".16"/>
+  <!-- 长耳朵 -->
+  <g transform="rotate(-8 64 94)">
+    <ellipse cx="51" cy="45" rx="17" ry="40" fill="url(#mianFur)" stroke="#423642" stroke-width="4.3"/>
+    <ellipse cx="51" cy="48" rx="7.5" ry="26" fill="#FFBCC8"/>
+    <path d="M43 28C43 20 47 15 52 15" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(8 96 94)">
+    <ellipse cx="109" cy="45" rx="17" ry="40" fill="url(#mianFur)" stroke="#423642" stroke-width="4.3"/>
+    <ellipse cx="109" cy="48" rx="7.5" ry="26" fill="#FFBCC8"/>
+  </g>
+  <!-- 绒球尾巴 -->
+  <circle cx="120" cy="166" r="14" fill="#FFF8EC" stroke="#423642" stroke-width="4"/>
+  <!-- 小脚 -->
+  <ellipse cx="54" cy="183" rx="22" ry="11" fill="#FFF8EC" stroke="#423642" stroke-width="4.2"/>
+  <ellipse cx="106" cy="183" rx="22" ry="11" fill="#FFF8EC" stroke="#423642" stroke-width="4.2"/>
+  <ellipse cx="53" cy="183" rx="9" ry="5" fill="#FFC7CA"/>
+  <ellipse cx="107" cy="183" rx="9" ry="5" fill="#FFC7CA"/>
+  <!-- 身体 -->
+  <path d="M52 132C62 124 98 124 108 132L118 172C117 182 103 186 80 186C57 186 43 182 42 172Z" fill="url(#mianDress)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M62 132C66 146 66 162 60 174M98 132C94 146 94 162 100 174" fill="none" stroke="#419F93" stroke-width="3.6" stroke-linecap="round" opacity=".85"/>
+  <path d="M70 135C73 140 87 140 90 135L88 146C83 149 77 149 72 146Z" fill="#FFF6E6" stroke="#423642" stroke-width="3.4" stroke-linejoin="round"/>
+  <circle cx="80" cy="152" r="8" fill="#FFF0A7" stroke="#423642" stroke-width="3.2"/>
+  <path d="M80 146L81.8 150L86 150.5L82.8 153.3L83.8 157.5L80 155.2L76.2 157.5L77.2 153.3L74 150.5L78.2 150Z" fill="#FFFDF4"/>
+  <!-- 小手臂 -->
+  <path d="M56 139C43 144 35 154 37 166C39 176 51 174 55 162L61 148Z" fill="#FFF6E6" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M104 139C117 144 125 154 123 166C121 176 109 174 105 162L99 148Z" fill="#FFF6E6" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <ellipse cx="42" cy="167" rx="8" ry="7" fill="#FFF8EC" stroke="#423642" stroke-width="3.4"/>
+  <ellipse cx="118" cy="167" rx="8" ry="7" fill="#FFF8EC" stroke="#423642" stroke-width="3.4"/>
+  <!-- 脑袋 -->
+  <ellipse cx="80" cy="91" rx="54" ry="48" fill="url(#mianFur)" stroke="#423642" stroke-width="4.2"/>
+  <!-- 小刘海阴影 -->
+  <path d="M57 58C67 50 82 48 95 52" fill="none" stroke="#F3D9C1" stroke-width="4" stroke-linecap="round"/>
+  <!-- 雏菊发夹 -->
+  <g transform="translate(113 67)">
+    <ellipse cx="0" cy="-9" rx="5.5" ry="8" fill="#FFFFFF" stroke="#423642" stroke-width="2.4"/>
+    <ellipse cx="9" cy="-1" rx="8" ry="5.5" fill="#FFFFFF" stroke="#423642" stroke-width="2.4"/>
+    <ellipse cx="6" cy="8" rx="5.5" ry="8" transform="rotate(-35 6 8)" fill="#FFFFFF" stroke="#423642" stroke-width="2.4"/>
+    <ellipse cx="-6" cy="8" rx="5.5" ry="8" transform="rotate(35 -6 8)" fill="#FFFFFF" stroke="#423642" stroke-width="2.4"/>
+    <ellipse cx="-9" cy="-1" rx="8" ry="5.5" fill="#FFFFFF" stroke="#423642" stroke-width="2.4"/>
+    <circle cx="0" cy="0" r="7" fill="#FFD365" stroke="#423642" stroke-width="2.8"/>
+  </g>
+  <!-- 五官 -->
+  <ellipse cx="59" cy="95" rx="7.2" ry="9.7" fill="#48353D"/>
+  <ellipse cx="101" cy="95" rx="7.2" ry="9.7" fill="#48353D"/>
+  <circle cx="61.7" cy="91.3" r="3" fill="#FFFFFF"/>
+  <circle cx="103.7" cy="91.3" r="3" fill="#FFFFFF"/>
+  <circle cx="57" cy="98.4" r="1.5" fill="#FFFFFF" opacity=".9"/>
+  <circle cx="99" cy="98.4" r="1.5" fill="#FFFFFF" opacity=".9"/>
+  <ellipse cx="44" cy="109" rx="11.5" ry="6.4" fill="#FF9FA5" opacity=".48"/>
+  <ellipse cx="116" cy="109" rx="11.5" ry="6.4" fill="#FF9FA5" opacity=".48"/>
+  <path d="M75 104C77 101 83 101 85 104L80 108Z" fill="#EA9299" stroke="#A45D62" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M80 108V112M80 112C75 117 70 117 67 113M80 112C85 117 90 117 93 113" fill="none" stroke="#8F5958" stroke-width="3" stroke-linecap="round"/>
+  <path d="M76 114H79.5V119C79.5 121 76 121 76 119ZM80.5 114H84V119C84 121 80.5 121 80.5 119Z" fill="#FFFFFF" stroke="#423642" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 200" role="img" aria-label="阿澈：戴青绿色棒球帽和圆框眼镜的 Q 版男孩">
+  <defs>
+    <linearGradient id="cheCap" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4EC3B4"/>
+      <stop offset="1" stop-color="#2F9D98"/>
+    </linearGradient>
+    <linearGradient id="cheHoodie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD96B"/>
+      <stop offset="1" stop-color="#FFC44D"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="188" rx="44" ry="8" fill="#3E3340" opacity=".16"/>
+  <!-- 后发 -->
+  <path d="M25 95C23 57 49 26 82 24C118 22 140 52 137 96C136 109 132 119 124 126L112 101H46L36 122C29 113 25 104 25 95Z" fill="#344B5F" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 运动鞋 -->
+  <path d="M44 179C44 171 74 171 75 180L78 188C78 194 42 194 42 187Z" fill="#FFF5E2" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M116 179C116 171 86 171 85 180L82 188C82 194 118 194 118 187Z" fill="#FFF5E2" stroke="#423642" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M47 184H70M90 184H113" stroke="#3BAA9F" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- 连帽衫主体 -->
+  <path d="M52 130C63 123 98 123 109 130L117 173C118 182 103 186 80 186C57 186 42 182 43 173Z" fill="url(#cheHoodie)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 袖子与手 -->
+  <path d="M53 134C39 137 29 149 30 161C32 173 46 175 54 163L63 146Z" fill="#FFD25A" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M107 134C121 137 131 149 130 161C128 173 114 175 106 163L97 146Z" fill="#FFD25A" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <circle cx="36" cy="165" r="9.5" fill="#FFE1C5" stroke="#423642" stroke-width="4"/>
+  <circle cx="124" cy="165" r="9.5" fill="#FFE1C5" stroke="#423642" stroke-width="4"/>
+  <!-- 口袋与抽绳 -->
+  <path d="M62 165C69 159 92 159 98 165L94 177H66Z" fill="#FFE38A" stroke="#423642" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M69 140L67 154M91 140L93 154" fill="none" stroke="#FFF9E8" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="69" cy="155" r="2.7" fill="#423642"/>
+  <circle cx="93" cy="155" r="2.7" fill="#423642"/>
+  <!-- 耳朵 -->
+  <circle cx="29" cy="101" r="12" fill="#FFE1C5" stroke="#423642" stroke-width="4"/>
+  <circle cx="132" cy="101" r="12" fill="#FFE1C5" stroke="#423642" stroke-width="4"/>
+  <!-- 脸 -->
+  <ellipse cx="81" cy="93" rx="52" ry="46" fill="#FFE2C7" stroke="#423642" stroke-width="4.2"/>
+  <!-- 碎发刘海 -->
+  <path d="M29 92C29 57 53 35 85 34C117 33 135 57 134 92L122 82L117 65L105 82L88 61L73 82L59 67L48 84Z" fill="#344B5F" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M53 56C65 46 82 43 96 46" fill="none" stroke="#5F7B91" stroke-width="3.4" stroke-linecap="round" opacity=".85"/>
+  <!-- 棒球帽 -->
+  <path d="M38 56C39 29 58 15 83 16C110 17 126 34 125 56C96 51 65 51 38 56Z" fill="url(#cheCap)" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M116 52C134 48 150 55 147 63C135 67 118 64 108 60Z" fill="#288F8B" stroke="#423642" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M80 16V50" fill="none" stroke="#278E8B" stroke-width="3" opacity=".55"/>
+  <circle cx="81" cy="45" r="12" fill="#FFE081" stroke="#423642" stroke-width="3.6"/>
+  <path d="M81 38L83.4 43.1L89 43.8L84.9 47.6L86 53.1L81 50.3L76 53.1L77.1 47.6L73 43.8L78.6 43.1Z" fill="#FFF9E5"/>
+  <!-- 五官 -->
+  <ellipse cx="60" cy="98" rx="6.6" ry="9.2" fill="#3D3038"/>
+  <ellipse cx="102" cy="98" rx="6.6" ry="9.2" fill="#3D3038"/>
+  <circle cx="62.2" cy="94.6" r="2.8" fill="#FFFFFF"/>
+  <circle cx="104.2" cy="94.6" r="2.8" fill="#FFFFFF"/>
+  <circle cx="57.6" cy="101.3" r="1.4" fill="#FFFFFF" opacity=".85"/>
+  <circle cx="99.6" cy="101.3" r="1.4" fill="#FFFFFF" opacity=".85"/>
+  <circle cx="60" cy="98" r="14.5" fill="none" stroke="#4A3D43" stroke-width="3.4"/>
+  <circle cx="102" cy="98" r="14.5" fill="none" stroke="#4A3D43" stroke-width="3.4"/>
+  <path d="M74.5 97C77 94.5 85 94.5 87.5 97" fill="none" stroke="#4A3D43" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M44 99L35 96M118 99L127 96" fill="none" stroke="#4A3D43" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+  <ellipse cx="45" cy="112" rx="10" ry="5" fill="#FF957F" opacity=".4"/>
+  <ellipse cx="117" cy="112" rx="10" ry="5" fill="#FF957F" opacity=".4"/>
+  <path d="M72 112C77 120 86 120 91 112" fill="#FFF8EC" stroke="#8F5548" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M77 119C80 122 83 122 86 119" fill="none" stroke="#D8756A" stroke-width="3" stroke-linecap="round"/>
+</svg>
