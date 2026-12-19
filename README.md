@@ -2,6 +2,8 @@
 
 > 在真实的地图上，留一枚自己的小脚印。
 
+**公网地址：<https://wuhan-footprint-map-production.up.railway.app>**（Railway 托管，打开即用，无需本机运行）
+
 一个只做“地图底座”的武汉实时标记地图：打开就能看到铺满三镇的示例邻居，在武汉市行政区范围内点一个位置，选一个原创 Q 版分身，留下称呼和此刻的一句话。别人打开同一个地址（或同一 Wi-Fi 的第二个窗口）就能看到你的小标记；可以「搬个家」「改名片」「收起」。
 
 当前版本 **v0.1 底座版**：没有聊天、回复、送糖、触碰、好友或私信。它的目标是把「真实地图 + 小标记 + 身份 + 实时同步」的地基先跑通。
@@ -12,6 +14,7 @@
 
 ## 马上看
 
+- **在线版**：直接打开 <https://wuhan-footprint-map-production.up.railway.app>，任何能上网的人都可以进
 - Node.js 20+，运行 `启动落脚武汉.bat`，或在本目录执行 `node server.mjs --port 4320`
 - 浏览器打开 **http://localhost:4320**
 - 首次打开会看到 41 位「示例邻居」— 卡片中明确标注，只是用来把武汉三镇铺开看的演示点，不是真实用户
@@ -72,6 +75,7 @@ npm test
 ```text
 wuhan-map/
 ├─ server.mjs                  # Node 内置模块：静态服务 + API + SSE + JSON 持久化
+├─ Dockerfile                  # Railway / Render 云部署镜像（Node 22 Alpine，监听 0.0.0.0）
 ├─ src/geo.mjs                 # 读取武汉 13 区 GeoJSON，点面判断
 ├─ public/
 │  ├─ index.html               # 全屏地图 + 落脚卡 + 编辑弹窗
@@ -91,4 +95,6 @@ wuhan-map/
 
 - 地图瓦片 © 高德地图；行政边界来源为 DataV.GeoAtlas（https://geo.datav.aliyun.com/areas_v3/bound/420100_full.json），仅用于区界显示和点面校验，原样随包。若地图瓦片网络不可用，会提示并保留轮廓与标记逻辑（无底图）。
 - 这是同城轻标记原型，不是定位追踪器：标记不会自动移动、不会读取地址、没有访问记录展示。
+- **公网托管**：Railway `wuhan-footprint-map` 服务，Dockerfile 构建，单实例；`/data` 挂了 Railway Volume，`data/wuhan.json` 存在卷里。当前使用 Railway 试用额度（$5 / 30 天），到期后需要在 Railway 控制台续期或迁移；免费实例可能会休眠。公网访问地图瓦片仍需联网。
+- 托管仓库：<https://github.com/silenttaxes/wuhan-footprint-map>（公开）。
 - 目前只存“最近一次位置”。V1 可加：附近/同区筛选、查看某区热度、时效性自动淡出、举报审核、小房间等。
